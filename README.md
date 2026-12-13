@@ -122,9 +122,9 @@ Jest + Supertest run against a separate database (`MONGO_URI_TEST`), and the sui
 
 ## Screenshots
 
-![Dashboard](docs/dashboard.png)
-![Open incident](docs/incident-open.png)
-![Resolved incident](docs/incident-resolved.png)
+![Dashboard](/Users/khushijain/Desktop/uptime-monitor/docs/Screenshot 2026-12-12 at 16.29.22.png)
+![Open incident](/Users/khushijain/Desktop/uptime-monitor/docs/Screenshot 2026-12-12 at 16.30.37.png)
+![Resolved incident](/Users/khushijain/Desktop/uptime-monitor/docs/Screenshot 2026-12-12 at 16.30.51.png)
 
 ## Known limitations
 
