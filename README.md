@@ -34,9 +34,9 @@ server/
 ├── src/
 │   ├── app.js             # Express app (no listen, so tests can import it)
 │   ├── config/            # DB connection
-│   ├── models/            # Service, Check, Incident
+│   ├── models/            # server, Check, Incident
 │   ├── controllers/       # service, incident, stats
-│   ├── routes/
+│   ├── routes/            # incidentroutes , serviceRoutes , statsrouter   
 │   ├── middleware/        # validators, error handler
 │   └── services/          # checkService, recordCheck, incidentService, worker
 └── tests/
